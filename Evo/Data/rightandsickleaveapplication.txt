@@ -1,0 +1,31 @@
+Here is a sample leave application for right and sick leave:
+
+**Right and Sick Leave Application**
+
+[Your Name]
+[Your Employee ID]
+[Your Department]
+[Date]
+
+[Recipient's Name]
+[Recipient's Designation]
+[Company/Organization Name]
+
+Dear [Recipient's Name],
+
+I am writing to request a right and sick leave for [number] days, from [start date] to [end date]. Due to [briefly mention the reason for leave, e.g. personal reasons, family emergency, illness, etc.].
+
+I am not feeling well and need to take some time off to recover and attend to my health. I apologize for any inconvenience this may cause and will ensure that all my tasks are completed before taking leave. I will also be available by email if anything urgent comes up while I am away.
+
+I have reviewed my leave balance and I have sufficient right and sick leave available to cover my absence. I have attached a doctor's certificate [if applicable] to support my application.
+
+I would like to request your approval for my leave application. If there are any issues or concerns, please let me know and I will be happy to discuss them with you.
+
+Thank you for your understanding and support.
+
+Sincerely,
+
+[Your Signature]
+[Your Name]
+
+**Note:** This is a sample application, please modify it as per your company's policies and requirements. Also, make sure to attach a doctor's certificate if it is required by your company's HR policies.

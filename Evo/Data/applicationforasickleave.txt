@@ -1,0 +1,31 @@
+Here is an application for a sick leave:
+
+[Your Name]
+[Your Address]
+[City, State, Pincode]
+[Date]
+
+[Recipient's Name]
+[Recipient's Designation]
+[School/College/Company Name]
+[School/College/Company Address]
+[City, State, Pincode]
+
+Dear [Recipient's Name],
+
+I am writing to request a leave of absence from [School/College/Company Name] for [number of days] days, from [start date] to [end date], due to health reasons.
+
+Unfortunately, I am currently unwell and am unable to attend [school/college/work] as I am experiencing [briefly mention your illness or symptoms, e.g. fever, headache, stomach problem, etc.]. I am under medical treatment and need some time to recover.
+
+I apologize for any inconvenience this may cause and will ensure that I catch up on any missed work as soon as I am feeling better. I will provide a medical certificate from my doctor, if required.
+
+I kindly request you to grant me leave for the aforementioned period. If there is any urgent work that needs to be completed, please let me know and I will make arrangements to complete it remotely.
+
+Thank you for your understanding and support.
+
+Sincerely,
+
+[Your Signature]
+[Your Name]
+
+Please note that you should customize this application according to your needs and circumstances. Also, be sure to keep a polite and respectful tone throughout the application.
